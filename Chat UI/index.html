@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Chats</h2>
+
+        <div class="user active">
+            <img src="https://i.pravatar.cc/40?img=1">
+            <div>
+                <p class="name">Alex</p>
+                <span>Typing...</span>
+            </div>
+        </div>
+
+        <div class="user">
+            <img src="https://i.pravatar.cc/40?img=2">
+            <div>
+                <p class="name">Emma</p>
+                <span>Hey there!</span>
+            </div>
+        </div>
+
+        <div class="user">
+            <img src="https://i.pravatar.cc/40?img=3">
+            <div>
+                <p class="name">John</p>
+                <span>See you soon</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- CHAT AREA -->
+    <main class="chat">
+
+        <!-- HEADER -->
+        <header class="chat-header">
+            <div class="chat-user">
+                <img src="https://i.pravatar.cc/40?img=1">
+                <div>
+                    <p>Alex</p>
+                    <span>Online</span>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button>📞</button>
+                <button>🎥</button>
+                <button>⋮</button>
+            </div>
+        </header>
+
+        <!-- MESSAGES -->
+        <div class="messages" id="messages">
+            <div class="msg received">Hey! How are you?</div>
+            <div class="msg sent">I'm good 😄 What about you?</div>
+            <div class="msg received">Doing great! Want to catch up?</div>
+        </div>
+
+        <!-- INPUT -->
+        <div class="input-area">
+            <button class="icon">😊</button>
+            <input type="text" id="input" placeholder="Type a message...">
+            <button class="send" onclick="sendMessage()">➤</button>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
